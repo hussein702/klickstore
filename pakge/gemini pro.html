@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini pro | Klick Store</title>
+
+    <link rel="stylesheet" href="../lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../css/site.css" />
+    <link rel="stylesheet" href="../Klick.styles.css" />
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #0f0f0f;
+            color: #eee;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        .page-head {
+            background: rgba(255,255,255,.03);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 18px;
+            padding: 18px;
+        }
+
+        .soft-card {
+            background: rgba(26,26,26,.92);
+            border: 1px solid rgba(255,255,255,.10);
+            border-radius: 18px;
+            overflow: hidden;
+            height: 100%;
+            min-height: 560px;
+            display: flex;
+            flex-direction: column;
+            transition: .2s;
+        }
+
+        .soft-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(229,57,53,.35);
+            box-shadow: 0 10px 30px rgba(0,0,0,.25);
+        }
+
+        .img-cover {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .badge-top {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-weight: 800;
+            background: rgba(229,57,53,.95);
+            color: #fff;
+            box-shadow: 0 10px 22px rgba(229,57,53,.25);
+            font-size: .85rem;
+        }
+
+        .badge-discount {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(255,183,77,.95);
+            color: #111;
+            font-weight: 900;
+            font-size: .85rem;
+        }
+
+        .price {
+            font-size: 1.65rem;
+            font-weight: 900;
+        }
+
+        .strike {
+            text-decoration: line-through;
+            color: #9e9e9e;
+            font-weight: 700;
+        }
+
+        .muted {
+            color: #bdbdbd;
+        }
+
+        .pill {
+            display: inline-flex;
+            gap: 8px;
+            align-items: center;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(255,255,255,.04);
+            border: 1px solid rgba(255,255,255,.10);
+            color: #eaeaea;
+            font-weight: 800;
+            font-size: .85rem;
+        }
+
+        .desc-body {
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            line-height: 1.5;
+            min-height: calc(1.5em * 3);
+        }
+
+        .btn-buy {
+            background: #e53935;
+            border: none;
+            color: #fff;
+            font-weight: 900;
+            border-radius: 999px;
+            padding: 11px 14px;
+            transition: .2s;
+        }
+
+        .btn-buy:hover {
+            background: #d32f2f;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <header b-36rnifbqqv class="main-header shadow-sm">
+        <nav b-36rnifbqqv class="navbar navbar-expand-lg navbar-dark">
+            <div b-36rnifbqqv class="container">
+                <img src="../logo-40.png" alt="Klick Logo" style="height:40px; width:40px; border-radius:50%; object-fit:cover;">
+
+                <a class="navbar-brand fw-bold fs-4" href="../index.html">
+                    <span b-36rnifbqqv style="color:#e53935;">Klick</span> <span b-36rnifbqqv class="text-light">Store</span>
+                </a>
+
+                <button b-36rnifbqqv class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar" aria-expanded="false" aria-label="تبديل التنقل">
+                    <span b-36rnifbqqv class="navbar-toggler-icon"></span>
+                </button>
+
+                <div b-36rnifbqqv class="collapse navbar-collapse" id="mainNavbar">
+                    <ul b-36rnifbqqv class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li b-36rnifbqqv class="nav-item px-2">
+                            <a class="nav-link nav-link-custom" href="../index.html">الرئيسية</a>
+                        </li>
+                        <li b-36rnifbqqv class="nav-item px-2">
+                            <a class="nav-link nav-link-custom" href="who_us.html">من نحن</a>
+                        </li>
+                        <li b-36rnifbqqv class="nav-item px-2">
+                            <a class="nav-link nav-link-custom" href="../index.html#subscriptions">الاشتراكات</a>
+                        </li>
+                    </ul>
+
+                    <a b-36rnifbqqv href="https://api.whatsapp.com/send/?phone=962778198239&text&type=phone_number&app_absent=0"
+                       target="_blank" class="btn contact-btn px-4 py-2 fw-semibold">
+                        تواصل معنا
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div b-36rnifbqqv class="">
+        <main b-36rnifbqqv role="main" class="">
+            <div class="container py-4">
+                <div class="page-head mb-4">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-12">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="rounded-4 overflow-hidden" style="width:84px;height:84px;border:1px solid rgba(255,255,255,.10);">
+                                    <img src="../uploads/products/K (6).png" class="w-100 h-100" style="object-fit:cover" alt="Gemini pro">
+                                </div>
+                                <div>
+                                    <h2 class="fw-bold mb-1">📦 بكجات: Gemini pro</h2>
+                                    <div class="muted">
+                                        اختر البكج المناسب — كل بكج يوضح السعر والخصم والمدة
+                                    </div>
+                                    <div class="mt-2 d-flex flex-wrap gap-2">
+                                        <span class="pill"><i class="bi bi-shield-check"></i> دعم سريع</span>
+                                        <span class="pill"><i class="bi bi-lightning-charge"></i> تفعيل خلال دقائق</span>
+                                        <span class="pill"><i class="bi bi-cash-coin"></i> أسعار واضحة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="soft-card position-relative">
+                            <span class="badge-top">خصم 50%</span>
+                            <img src="../uploads/products/K (6).png" class="img-cover" loading="lazy" decoding="async" alt="Gemini pro">
+
+                            <div class="p-3 p-lg-4 d-flex flex-column flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                                    <h5 class="fw-bold mb-0">Gemini pro</h5>
+                                    <span class="pill"><i class="bi bi-sort-numeric-down"></i> 1</span>
+                                </div>
+
+                                <div class="muted small mb-2">
+                                    <i class="bi bi-box-seam"></i> بكج ضمن منتج: <span class="text-light fw-bold">Gemini pro</span>
+                                </div>
+
+                                <div class="d-flex align-items-end gap-2 flex-wrap mb-2">
+                                    <div class="price">15 د.أ</div>
+                                    <div class="strike">30 د.أ</div>
+                                    <div class="badge-discount"><i class="bi bi-tags"></i> خصم</div>
+                                </div>
+
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="pill"><i class="bi bi-calendar2-week"></i> المدة: 1 شهر</span>
+                                    <span class="pill"><i class="bi bi-check-circle"></i> مفعل</span>
+                                </div>
+
+                                <p class="desc-body muted mb-3">
+                                    اختر هذا البكج إذا كنت تريد حسابًا مفعلًا وجاهزًا خاصًا بك.
+                                </p>
+
+                                <div class="d-grid mt-auto">
+                                    <a href="https://api.whatsapp.com/send/?phone=962778198239&text&type=phone_number&app_absent=0"
+                                       target="_blank" class="btn btn-buy w-100">
+                                        شراء البكج عبر واتساب <i class="bi bi-whatsapp ms-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </main>
+    </div>
+
+    <footer b-36rnifbqqv class="klick-footer text-white pt-5 pb-3" data-aos="fade-up" data-aos-delay="200" dir="rtl">
+        <div b-36rnifbqqv class="container">
+            <div b-36rnifbqqv class="row gy-4">
+
+                <div b-36rnifbqqv class="col-md-4 text-center text-md-start">
+                    <h4 b-36rnifbqqv class="fw-bold mb-3"><span b-36rnifbqqv style="color:#e12f2f">Klick</span> Store</h4>
+                    <p b-36rnifbqqv class="text-light-50">
+                        متجر رقمي متخصص بتقديم اشتراكات وخدمات تقنية جاهزة،
+                        مع دعم سريع وسهولة في طلب الخدمة عبر الواتساب.
+                        هدفنا هو توفير حلول موثوقة بأسعار مناسبة.
+                    </p>
+                </div>
+
+                <div b-36rnifbqqv class="col-md-4 text-center">
+                    <h5 b-36rnifbqqv class="fw-semibold mb-3 text-light">روابط سريعة</h5>
+                    <ul b-36rnifbqqv class="list-unstyled mb-0">
+                        <li b-36rnifbqqv class="mb-2"><a b-36rnifbqqv class="footer-link" href="../index.html">الرئيسية</a></li>
+                        <li b-36rnifbqqv class="mb-2"><a class="footer-link text-decoration-none text-white" href="who_us.html">من نحن</a></li>
+                        <li b-36rnifbqqv class="mb-2"><a class="footer-link text-decoration-none text-white" href="../index.html#subscriptions">الاشتراكات</a></li>
+                    </ul>
+                </div>
+
+                <div b-36rnifbqqv class="col-md-4 text-center text-md-end">
+                    <h5 b-36rnifbqqv class="fw-semibold mb-3 text-light">تواصل معنا</h5>
+                    <div b-36rnifbqqv class="d-flex justify-content-center justify-content-md-end gap-3">
+
+                        <a b-36rnifbqqv href="https://www.facebook.com/share/1HJLc8cDHS/?mibextid=wwXIfr" class="social-link">
+                            <i b-36rnifbqqv class=" fa-brands fa-facebook fs-4"></i>
+                        </a>
+
+                        <a b-36rnifbqqv href="https://www.instagram.com/klick._.store?igsh=MWdwa2drYTRwMjZ5&utm_source=qr" class="social-link">
+                            <i b-36rnifbqqv class="fa-brands fa-instagram fs-4"></i>
+                        </a>
+
+                        <a b-36rnifbqqv href="https://api.whatsapp.com/send/?phone=962778198239&text&type=phone_number&app_absent=0" class="social-link">
+                            <i b-36rnifbqqv class="fa-brands fa-whatsapp fs-4"></i>
+                        </a>
+
+                    </div>
+
+                    <p b-36rnifbqqv class="text-light-50 mt-3 small">
+                        <div b-36rnifbqqv class="d-flex align-items-center gap-4 flex-wrap justify-content-center justify-content-md-start text-center text-md-start">
+                            <span b-36rnifbqqv><i b-36rnifbqqv class="fa-brands fa-whatsapp me-1"></i> 0778198239</span>
+                            <span b-36rnifbqqv><i b-36rnifbqqv class="fa-regular fa-envelope me-1"></i>support@klick.me</span>
+                        </div>
+                    </p>
+                </div>
+
+            </div>
+
+            <hr b-36rnifbqqv class="mt-4 border-secondary" />
+
+            <div b-36rnifbqqv class="text-center small text-light-50">
+                © 2026 <span b-36rnifbqqv class="fw-bold" style="color:#e12f2f">Klick Store</span> – جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../lib/jquery/dist/jquery.min.js" defer></script>
+    <script src="../lib/bootstrap/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="../js/site.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+
+    <script>
+        window.addEventListener("load", function () {
+            if (window.AOS) AOS.init({ duration: 800, once: true });
+        });
+    </script>
+</body>
+</html>
